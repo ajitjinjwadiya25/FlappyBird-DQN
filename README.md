@@ -1,18 +1,17 @@
 # Flappy Bird Agent using Deep Q-Network (DQN)
 
 ## About the Project
+This project focuses on understanding and working with a Flappy Bird game-playing agent using Deep Q-Network (DQN), a Reinforcement Learning algorithm.
 
-I built an AI agent that learns to play the Flappy Bird game using Deep Q-Network (DQN), a Reinforcement Learning algorithm.
+I followed the learning material and implementation shared by Shradha-Khapra Ma'am, studied the code, and explored how an AI agent learns to play the game through rewards and penalties.
 
-The agent interacts with the game, learns from rewards and penalties, and tries to improve its actions over time.
+## What I Worked On
 
-## What I Implemented
-
-1) Built a Deep Q-Network using PyTorch.
-2) Used Experience Replay to learn from past experiences.
-3) Implemented a Target Network to make training more stable.
-4) Used Epsilon-Greedy Exploration to balance exploration and learning.
-5) Trained and tested the agent in the Flappy Bird environment.
+1) Studied the Deep Q-Network (DQN) implementation using PyTorch.
+2) Understood how Experience Replay helps the agent learn from past experiences.
+3) Explored how Target Network updates help make training more stable.
+4) Worked with Epsilon-Greedy Exploration to understand exploration and exploitation.
+5) Ran the training and testing process in the Flappy Bird environment.
 
 ## Tools and Technologies
 
@@ -32,8 +31,8 @@ The agent interacts with the game, learns from rewards and penalties, and tries 
 
 ## Training
 
-I trained the agent for 1,000 episodes on Google Colab using an NVIDIA T4 GPU.
+I ran the training process for 1,000 episodes on Google Colab using an NVIDIA T4 GPU.
 
 ## My Learning
 
-While working on this project, I got practical experience with Reinforcement Learning, Deep Q-Learning, neural networks, and how an AI agent learns through trial and error.
+Through this project, I gained a better understanding of Reinforcement Learning, Deep Q-Learning, neural networks, and how an AI agent learns through trial and error.
